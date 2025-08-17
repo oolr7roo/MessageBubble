@@ -1,0 +1,571 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9208088429224509053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 423
+    y: 302
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: 
+    Text: 
+    CharacterSprite: {fileID: 0}
+  ParentNode: {fileID: 2505128028443659695}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 1
+  _externalFunctionName: Fail1
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-8762883659930002865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: -783
+    y: 302
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uC090\uC57D\uC774"
+    Text: "\uBA39\uC744\uACE0\uC57C?"
+    CharacterSprite: {fileID: 21300000, guid: 7bd50c0d9cdc63c45b04996256d5ce37, type: 3}
+  ParentNode: {fileID: 0}
+  ChildNode: {fileID: 2424852958223730860}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-8415166977342767957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: -325
+    y: 308
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uC090\uC57D\uC774"
+    Text: "\uC5B4\uB5BB\uAC8C\uC5D0..?"
+    CharacterSprite: {fileID: 21300000, guid: 7bd50c0d9cdc63c45b04996256d5ce37, type: 3}
+  ParentNode: {fileID: 2424852958223730860}
+  ChildNode: {fileID: -2384282006151018204}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-6952246782907286708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 148
+    y: 97
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: " <color=yellow>{Backsook}</color>\uC6D0<br>\uC5EC\uAE30\uC694!\uC798 \uBA39\uACA0\uC2B5\uB2C8\uB2E4."
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -2384282006151018204}
+  ChildNode: {fileID: 4866107567579505188}
+  _isExternalFunc: 1
+  _externalFunctionName: Success
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-5077624860838994682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 1058
+    y: 431
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: ReTry
+    Text: ReTry
+    CharacterSprite: {fileID: 0}
+  ParentNode: {fileID: -2421358278366179763}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 1
+  _externalFunctionName: Retry
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-2421358278366179763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 861
+    y: 447
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: ReTry
+    Text: "\uC2DD\uC911\uB3C5\uC73C\uB85C \uC0AC\uB9DD<br>\uB2E4\uC2DC\uC2DC\uC791"
+    CharacterSprite: {fileID: 21300000, guid: 6993d79be2052024eb1cdd9d0ed1a1aa, type: 3}
+  ParentNode: {fileID: 2663341653662232559}
+  ChildNode: {fileID: -5077624860838994682}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &-2384282006151018204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1717f3c6dba9fa40844ddacac301510, type: 3}
+  m_Name: Answer Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: -66
+    y: 317
+    width: 190
+    height: 195
+  IsDragging: 1
+  IsSelected: 0
+  Answers:
+  - "\uBC31\uC219"
+  - "\uB2ED\uB3C4\uB9AC\uD0D5"
+  - "\uD6C4\uB77C\uC774\uB4DC"
+  - "\uC591\uB150"
+  - "\uC8FD"
+  AnswerKeys: []
+  ParentNode: {fileID: -8415166977342767957}
+  ChildNodes:
+  - {fileID: -6952246782907286708}
+  - {fileID: 2505128028443659695}
+  - {fileID: 9065226486971570274}
+  - {fileID: 4792551991741944587}
+  - {fileID: 7903476110588415777}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33f741ea10ebcf842a91c9b871dd032a, type: 3}
+  m_Name: Loop
+  m_EditorClassIdentifier: 
+  NodesList:
+  - {fileID: -8762883659930002865}
+  - {fileID: 2424852958223730860}
+  - {fileID: -2384282006151018204}
+  - {fileID: -8415166977342767957}
+  - {fileID: -6952246782907286708}
+  - {fileID: 2505128028443659695}
+  - {fileID: 9065226486971570274}
+  - {fileID: 4792551991741944587}
+  - {fileID: 7903476110588415777}
+  - {fileID: 2663341653662232559}
+  - {fileID: 4866107567579505188}
+  - {fileID: -2421358278366179763}
+  - {fileID: -5077624860838994682}
+  - {fileID: -9208088429224509053}
+  - {fileID: 4395937207358328074}
+  - {fileID: 8906500828633529947}
+  - {fileID: 3403391327240396151}
+  VariablesConfig: {fileID: 11400000, guid: d5faf9fd5b18fd940b690b078e2cea88, type: 2}
+  _localizationTableName: 
+  _characterNamesLocalizationName: 
+  NodeToDrawLineFrom: {fileID: 0}
+  LinePosition: {x: 0, y: 0}
+  IsLocalizationSetUp: 0
+--- !u!114 &2424852958223730860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: -549
+    y: 305
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: "\uC751 \uBA39\uC744\uAC70\uC57C"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -8762883659930002865}
+  ChildNode: {fileID: -8415166977342767957}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &2505128028443659695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 178
+    y: 232
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: "<color=yellow>{Dakdori}</color>\uC6D0<br>\uC5EC\uAE30\uC694!\uCC39\uCC39\uCC39"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -2384282006151018204}
+  ChildNode: {fileID: -9208088429224509053}
+  _isExternalFunc: 0
+  _externalFunctionName: Fail1
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &2663341653662232559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 646
+    y: 426
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: Fail
+    Text: 
+    CharacterSprite: {fileID: 21300000, guid: 6993d79be2052024eb1cdd9d0ed1a1aa, type: 3}
+  ParentNode: {fileID: 0}
+  ChildNode: {fileID: -2421358278366179763}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &3403391327240396151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 400
+    y: 755
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: 
+    Text: 
+    CharacterSprite: {fileID: 0}
+  ParentNode: {fileID: 7903476110588415777}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 1
+  _externalFunctionName: Fail4
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &4395937207358328074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 419
+    y: 450
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: 
+    Text: 
+    CharacterSprite: {fileID: 0}
+  ParentNode: {fileID: 9065226486971570274}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 1
+  _externalFunctionName: Fail2
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &4792551991741944587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 111
+    y: 506
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: "<color=yellow>{yangnyum}</color>\uC6D0<br>\uC5EC\uAE30\uC694!\uB9DB\uC88B\uACE0
+      \uC601\uC591\uC88B\uC740 \uBCD1\uC544\uB9AC\u3137"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -2384282006151018204}
+  ChildNode: {fileID: 8906500828633529947}
+  _isExternalFunc: 0
+  _externalFunctionName: Fail3
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &4866107567579505188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 484
+    y: 147
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: Success
+    Text: "\uD3EC\uB3D9\uD3EC\uB3D9\uC0B4\uCC10\uB315\uB315\uC774"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -6952246782907286708}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 0
+  _externalFunctionName: 
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &7903476110588415777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 102
+    y: 657
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: "<color=yellow>{juk}</color>\uC6D0<br>\uC5EC\uAE30\uC694!\uAC74\uAC15\uD55C
+      \uB9DB\uC774\uB2F9"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -2384282006151018204}
+  ChildNode: {fileID: 3403391327240396151}
+  _isExternalFunc: 0
+  _externalFunctionName: Fail4
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &8906500828633529947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 422
+    y: 597
+    width: 190
+    height: 155
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: 
+    Text: 
+    CharacterSprite: {fileID: 0}
+  ParentNode: {fileID: 4792551991741944587}
+  ChildNode: {fileID: 0}
+  _isExternalFunc: 1
+  _externalFunctionName: Fail3
+  CharacterNameKey: 
+  SentenceTextKey: 
+--- !u!114 &9065226486971570274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32a464d8ccff4e40a60c45b40a1e648, type: 3}
+  m_Name: Sentence Node
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 11400000}
+  Rect:
+    serializedVersion: 2
+    x: 171
+    y: 361
+    width: 190
+    height: 135
+  IsDragging: 1
+  IsSelected: 0
+  _sentence:
+    CharacterName: "\uB315\uB315\uC774"
+    Text: "<color=yellow>{Horid}</color>\uC6D0<br>\uC5EC\uAE30\uC694!\uBCD1\uC544\uB9AC\uBC14\uC0AC\uC0AD"
+    CharacterSprite: {fileID: 21300000, guid: 828e92fa661120247b7bc900255b1e36, type: 3}
+  ParentNode: {fileID: -2384282006151018204}
+  ChildNode: {fileID: 4395937207358328074}
+  _isExternalFunc: 0
+  _externalFunctionName: Fail2
+  CharacterNameKey: 
+  SentenceTextKey: 

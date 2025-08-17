@@ -15,8 +15,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -78.59973
-    y: 314.80215
+    x: 1012.40027
+    y: 261.80215
     width: 210
     height: 155
   IsDragging: 1
@@ -44,8 +44,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 418.2008
-    y: 220.40152
+    x: 1509.2008
+    y: 167.40152
     width: 190
     height: 135
   IsDragging: 1
@@ -76,8 +76,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 957.1996
-    y: 312.2014
+    x: 2048.1997
+    y: 259.2014
     width: 190
     height: 135
   IsDragging: 1
@@ -107,10 +107,10 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -872.2002
-    y: 282.00204
+    x: 218.7998
+    y: 229.00204
     width: 190
-    height: 135
+    height: 155
   IsDragging: 1
   IsSelected: 0
   _sentence:
@@ -119,8 +119,8 @@ MonoBehaviour:
     CharacterSprite: {fileID: 21300000, guid: c03d0e70107745d48b9cc5f2abe74fe5, type: 3}
   ParentNode: {fileID: 0}
   ChildNode: {fileID: 8641861406733518020}
-  _isExternalFunc: 0
-  _externalFunctionName: 
+  _isExternalFunc: 1
+  _externalFunctionName: Test
   CharacterNameKey: Demo_Name
   SentenceTextKey: Demo_Welcome
 --- !u!114 &-969988046379566455
@@ -138,8 +138,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -577.80005
-    y: 181.20065
+    x: 513.19995
+    y: 128.20065
     width: 190
     height: 135
   IsDragging: 1
@@ -201,8 +201,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 644.3996
-    y: 202.6008
+    x: 1735.3997
+    y: 148.6008
     width: 240
     height: 160
   IsDragging: 1
@@ -231,8 +231,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 165.20062
-    y: 114.79971
+    x: 1256.2007
+    y: 61.799713
     width: 190
     height: 135
   IsDragging: 1
@@ -262,8 +262,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -84.19983
-    y: 109.9996
+    x: 1006.8002
+    y: 56.999603
     width: 210
     height: 155
   IsDragging: 1
@@ -291,8 +291,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 180.60028
-    y: 325.202
+    x: 1271.6003
+    y: 272.202
     width: 190
     height: 135
   IsDragging: 1
@@ -322,8 +322,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: 949.39996
-    y: 75.60011
+    x: 2040.3999
+    y: 22.600113
     width: 190
     height: 135
   IsDragging: 1
@@ -353,8 +353,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -644.9999
-    y: 372.40182
+    x: 446.00012
+    y: 319.40186
     width: 190
     height: 135
   IsDragging: 1
@@ -384,8 +384,8 @@ MonoBehaviour:
   NodeGraph: {fileID: 11400000}
   Rect:
     serializedVersion: 2
-    x: -333.0004
-    y: 213.20132
+    x: 757.99963
+    y: 160.20132
     width: 190
     height: 135
   IsDragging: 1

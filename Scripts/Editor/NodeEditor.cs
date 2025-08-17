@@ -1,5 +1,6 @@
-using System;
+
 using System.Collections.Generic;
+#if UNITY_EDITOR
 using UnityEditor;
 using UnityEditor.Callbacks;
 using UnityEngine;
@@ -52,14 +53,14 @@ namespace cherrydev
 
         private bool _isLeftMouseDragFromEmpty;
         private bool _isMiddleMouseClickedOnNode;
-        
+
         private bool _showLocalizationKeys;
         private bool _showNodesDropdown;
         private bool _stylesInitialized;
-        
+
         private bool _isConnectingVariableNode;
         private bool _isConnectingToTrue;
-        
+
         private string _searchText = "";
 
         /// <summary>
@@ -68,7 +69,7 @@ namespace cherrydev
         private void OnEnable()
         {
             Selection.selectionChanged += ChangeEditorWindowOnSelection;
-            
+
             _nodeStyle = new GUIStyle();
             _nodeStyle.normal.background = EditorGUIUtility.Load(StringConstants.Node) as Texture2D;
             _nodeStyle.padding = new RectOffset(NodePadding, NodePadding, NodePadding, NodePadding);
@@ -146,7 +147,7 @@ namespace cherrydev
                 InitializeToolbarStyles();
                 _stylesInitialized = true;
             }
-            
+
             EditorGUI.DrawRect(new Rect(0, 0, position.width, position.height), _backgroundColor);
             DrawToolbar();
             GUI.BeginGroup(new Rect(0, ToolbarHeight, position.width, position.height - ToolbarHeight));
@@ -167,7 +168,7 @@ namespace cherrydev
             if (GUI.changed)
                 Repaint();
         }
-        
+
         /// <summary>
         /// Setting up nodes when opening the editor
         /// </summary>
@@ -370,7 +371,7 @@ namespace cherrydev
                 else if (node.GetType() == typeof(ModifyVariableNode))
                 {
                     ModifyVariableNode modifyVariableNode = (ModifyVariableNode)node;
-                    if (!string.IsNullOrEmpty(modifyVariableNode.VariableName) && 
+                    if (!string.IsNullOrEmpty(modifyVariableNode.VariableName) &&
                         modifyVariableNode.VariableName.ToLower().Contains(searchText))
                     {
                         CenterAndSelectNode(node);
@@ -380,7 +381,7 @@ namespace cherrydev
                 else if (node.GetType() == typeof(VariableConditionNode))
                 {
                     VariableConditionNode variableConditionNode = (VariableConditionNode)node;
-                    if (!string.IsNullOrEmpty(variableConditionNode.VariableName) && 
+                    if (!string.IsNullOrEmpty(variableConditionNode.VariableName) &&
                         variableConditionNode.VariableName.ToLower().Contains(searchText))
                     {
                         CenterAndSelectNode(node);
@@ -430,7 +431,7 @@ namespace cherrydev
                 {
                     ModifyVariableNode modifyVariableNode = (ModifyVariableNode)node;
                     prefix = "MV";
-                    nodeText = !string.IsNullOrEmpty(modifyVariableNode.VariableName) ? 
+                    nodeText = !string.IsNullOrEmpty(modifyVariableNode.VariableName) ?
                         $"Modify {modifyVariableNode.VariableName}" : "Empty";
 
                     if (nodeText.Length > 20)
@@ -440,7 +441,7 @@ namespace cherrydev
                 {
                     VariableConditionNode variableConditionNode = (VariableConditionNode)node;
                     prefix = "VC";
-                    nodeText = !string.IsNullOrEmpty(variableConditionNode.VariableName) ? 
+                    nodeText = !string.IsNullOrEmpty(variableConditionNode.VariableName) ?
                         $"If {variableConditionNode.VariableName}" : "Empty";
 
                     if (nodeText.Length > 20)
@@ -651,9 +652,9 @@ namespace cherrydev
                         backgroundColor = new Color(0.6f, 0.2f, 0.8f, 0.8f);
                     else if (childNode is SentenceNode)
                         backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
-                        backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
-                        backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
-                        backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
+                    backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
+                    backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
+                    backgroundColor = new Color(0.2f, 0.2f, 0.2f, 0.8f);
 
                     Handles.color = backgroundColor;
                     Handles.DrawSolidDisc(midPosition, Vector3.forward, 12f);
@@ -678,7 +679,7 @@ namespace cherrydev
 
             GUI.changed = true;
         }
-        
+
         /// <summary>
         /// Draw arrow at the midpoint of a connection line
         /// </summary>
@@ -1092,7 +1093,7 @@ namespace cherrydev
         {
             if (_currentNodeGraph != null)
                 _currentNodeGraph.EnsureVariablesConfig();
-            
+
             VariableConditionNode variableConditionNode = CreateInstance<VariableConditionNode>();
             InitializeNode(mousePositionObject, variableConditionNode, "Variable Condition Node");
         }
@@ -1105,11 +1106,11 @@ namespace cherrydev
         {
             if (_currentNodeGraph != null)
                 _currentNodeGraph.EnsureVariablesConfig();
-            
+
             ModifyVariableNode modifyVariableNode = CreateInstance<ModifyVariableNode>();
             InitializeNode(mousePositionObject, modifyVariableNode, "Modify Variable Node");
         }
-        
+
         /// <summary>
         /// Create Sentence Node at mouse position and add it to Node Graph asset
         /// </summary>
@@ -1223,7 +1224,7 @@ namespace cherrydev
 
                 NodeConnectionHelper.RemoveAllConnectionsForNode(node);
             }
-    
+
             GUI.changed = true;
         }
 
@@ -1270,3 +1271,4 @@ namespace cherrydev
         }
     }
 }
+#endif

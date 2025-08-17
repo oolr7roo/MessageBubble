@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
+#if UNITY_EDITOR
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.PackageManager;
@@ -55,7 +56,7 @@ namespace cherrydev
                 UpdateDefineSymbol(TimelineDefineSymbol, timelineInstalled);
                 UpdateDefineSymbol(LocalizationDefineSymbol, localizationInstalled);
             }
-        
+
             EditorApplication.update -= OnListProgress;
         }
 
@@ -64,7 +65,7 @@ namespace cherrydev
             NamedBuildTarget namedBuildTarget = NamedBuildTarget.FromBuildTargetGroup(EditorUserBuildSettings.selectedBuildTargetGroup);
             PlayerSettings.GetScriptingDefineSymbols(namedBuildTarget, out string[] currentDefines);
             List<string> definesList = currentDefines.ToList();
-        
+
             bool contains = definesList.Contains(defineSymbol);
 
             if (shouldEnable && !contains)
@@ -82,3 +83,4 @@ namespace cherrydev
         }
     }
 }
+#endif

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30402c10d300488491eb82eed1db9a20, type: 3}
+  m_Name: LoopVarNode
+  m_EditorClassIdentifier: 
+  NodeGraph: {fileID: 0}
+  Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  IsDragging: 0
+  IsSelected: 0
+  _variableName: LoopVarNode
+  _modifyType: 0
+  _boolValue: 0
+  _intValue: 0
+  _floatValue: 0
+  _stringValue: 
+  ParentNode: {fileID: -8415166977342767957, guid: c6d2380df4cb9894386b6aa62de548dc, type: 2}
+  ChildNode: {fileID: 2663341653662232559, guid: c6d2380df4cb9894386b6aa62de548dc, type: 2}

@@ -1,4 +1,5 @@
 ﻿using System;
+#if UNITY_EDITOR
 using UnityEditor;
 using UnityEditor.PackageManager;
 using UnityEditor.PackageManager.Requests;
@@ -29,7 +30,7 @@ namespace cherrydev
         /// <summary>
         /// Checks if the Unity Localization package is installed by looking for a key type.
         /// </summary>
-        private bool IsLocalizationPackageInstalled() => 
+        private bool IsLocalizationPackageInstalled() =>
             Type.GetType("UnityEngine.Localization.Tables.StringTable, Unity.Localization") != null;
 
         /// <summary>
@@ -209,7 +210,7 @@ namespace cherrydev
         {
             if (IsLocalizationPackageInstalled())
                 return;
-            
+
             AddRequest request = Client.Add(LocalizationPackageId);
             EditorUtility.DisplayProgressBar("Installing Package",
                 "Installing the Unity Localization package...", 0.5f);
@@ -241,3 +242,4 @@ namespace cherrydev
         }
     }
 }
+#endif

@@ -1,0 +1,16 @@
+{
+    "name": "DialogNodeBaseTests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:206a382126d6e894abb6f5a7659f592f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
